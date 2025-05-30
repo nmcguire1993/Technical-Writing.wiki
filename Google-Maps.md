@@ -11,7 +11,7 @@ Google’s high-powered “Maps” tool allows anyone to navigate anywhere in th
 ## 1. Find Your Destination
 1.	Select the Google Maps App icon on your phone’s home screen.
 
-![image one](/graphics/One.png)
+![image one](Technical-Writing/graphics/One.png)
 
 2.	Type your destination into the search bar.
 3.	Select your destination if it appears in the options below the search bar while typing.
