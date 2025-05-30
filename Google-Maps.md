@@ -10,17 +10,18 @@ Google’s high-powered “Maps” tool allows anyone to navigate anywhere in th
 
 ## 1. Find Your Destination
 1.	Select the Google Maps App icon on your phone’s home screen.
-
-![image one](Technical-Writing/graphics/One.png)
-
 2.	Type your destination into the search bar.
 3.	Select your destination if it appears in the options below the search bar while typing.
 4.	Tap the hourglass icon on your phone’s keyboard if the destination does not appear below the search bar while typing.
 5.	Tap the “Directions” button.
 
+<img alt="Imgage One" src="https://github.com/user-attachments/assets/4a8ed8bd-9151-4555-96cd-9031835967fa" width="280" height="600">  <img alt="Imgage Two" src="https://github.com/user-attachments/assets/4415e33e-36cc-4a15-b978-93a283c7c1eb" width="280" height="600">
+
 ## 2. Choose Your Route
 1.	Type in your starting point in the top field. You may use either your location or an address, city, or place name.
 2.	Tap the optional grey colored route to use that route instead of the predefined route if desired.
+
+<img alt="Imgage Three" src="https://github.com/user-attachments/assets/daf02ae4-94be-4961-a4b7-58523090a4c0" width="280" height="600">
 
 ## 3. Set Your Departure Time
 1.	Tap the menu icon next to the top field.
@@ -29,11 +30,14 @@ Google’s high-powered “Maps” tool allows anyone to navigate anywhere in th
 4.	Tap the arrows next to “Today” below the time field to change the date.
 5.	Tap the “Set” button to set your depart time.
 
+<img alt="Imgage Four" src="https://github.com/user-attachments/assets/808d4d50-16ea-49a3-957d-d83e871700cf" width="280" height="600">
 
 ## 4. Previewing Your Directions
 1.	Tap the estimated travel time and drag up or click “Steps & more” to view the step-by-step directions.
 2.	Tap each turn to open the route preview.
 3.	Navigate through the route preview by clicking the arrows at the bottom right of the screen.
+
+<img alt="Imgage Five" src="https://github.com/user-attachments/assets/3c1aab5c-983b-4ab5-8d56-e9455cae3bcc" width="280" height="600">
 
 ### Change View
      1. Tap the three dotted menu button at the top right of the screen.
@@ -41,6 +45,8 @@ Google’s high-powered “Maps” tool allows anyone to navigate anywhere in th
      3. Select “All traffic” to view the how heavy traffic is.
      4. Click the back arrow at the top left of the screen to return to the written directions.
      5. Click “Show map” to return to the map.
+
+<img alt="Imgage Six" src="https://github.com/user-attachments/assets/544db472-b148-4261-b470-ec05c983fa40" width="280" height="600">
 
 ## 5. Navigate to Your Destination
 1. Click “Start” to open the navigation screen.
