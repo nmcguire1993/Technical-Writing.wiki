@@ -13,6 +13,7 @@
 </html>
 ```
 
+## Introduction
 HTML stands for HyperText Markup Language. It is commonly the first coding language that people learn since it is so foundational to a webpage. Properly speaking however, HTML is a markup language, and not a coding language. A markup language takes basic content, like an article, and wraps that content in tags that define what kind of content it is to the browser. This enables the browser to parse through the content and display it appropriately to the user’s device.  
  
 Think of HTML like a dictionary, only instead of words being defined, its content. A paragraph has a `<p>` tag to denote it as a paragraph. A heading has an `<h1>` tag to define it as a heading, and so on. All websites begin with HTML. Although it doesn’t look very pretty in its most basic form, it is simple to learn. In fact, by the end of this article, you will have made an entire HTML page yourself! 
