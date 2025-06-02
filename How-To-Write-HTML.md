@@ -1,4 +1,19 @@
-`HTML` stands for HyperText Markup Language. It is commonly the first coding language that people learn since it is so foundational to a webpage. Properly speaking however, HTML is a markup language, and not a coding language. A markup language takes basic content, like an article, and wraps that content in tags that define what kind of content it is to the browser. This enables the browser to parse through the content and display it appropriately to the user’s device.  
+```
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>First HTML File</title>
+    </head>
+    <body>
+        <h1> This Is Your First HTML File!</h1>
+        <p>HTML stands for HyperText Markup Language. It is designed to format content for the browser to read and parse. All webpages begin with HTML as 
+        their foundation.</p>
+    </body>
+</html>
+```
+
+HTML stands for HyperText Markup Language. It is commonly the first coding language that people learn since it is so foundational to a webpage. Properly speaking however, HTML is a markup language, and not a coding language. A markup language takes basic content, like an article, and wraps that content in tags that define what kind of content it is to the browser. This enables the browser to parse through the content and display it appropriately to the user’s device.  
  
 Think of HTML like a dictionary, only instead of words being defined, its content. A paragraph has a `<p>` tag to denote it as a paragraph. A heading has an `<h1>` tag to define it as a heading, and so on. All websites begin with HTML. Although it doesn’t look very pretty in its most basic form, it is simple to learn. In fact, by the end of this article, you will have made an entire HTML page yourself! 
 
@@ -10,3 +25,45 @@ In the featured image for this article, you can see a basic HTML page. It begins
 The `<html>` tag is also always included in an HTML document. This tag defines the scope of the HTML document within the source-code editor. It is saying “everything within these tags is HTML code”. You can still write other coding languages between these tags, but they require special HTML tags to do so. We will discuss this further in a future article.  
 
 You will notice that the <html> tag has other wording inside of it `lang=”en”`. The `lang` in this code means “language” and it is an attribute. An attribute is a bit of code that is added to an element that enhances the element or adds something new to it. In this case, the “lang” attribute is assigned a value of “en” or English. This tells the browser that the document is written in English and that it should regard it as such.
+
+## The `<head>` Tag
+The `<head>` tag is a special tag in HTML since it does not affect the content of the HTML
+page, at least, not directly. All the information within the `<head>` tag is there for the
+browser to display the document properly. Within the <head> tag you will see a `<meta>`
+tag with an attribute (charset) that has a value of “UTF-8”. This `<meta>` tag tells the
+browser the specifics of what kind of characters to use (the “charset” attribute, in this
+case, UTF-8). Notice that the `<meta>` tag is also a self-enclosing tag. There are different
+`<meta>` tags, but they all specify something to the browser to help it display the
+webpage as intended by the coder (that’s you!).
+
+The other tag within the <head> tag is the `<title>` tag. The `<title>` tag tells the browser
+what the title of the specific page is that the user is on. Unlike the `<meta>` tags, the
+`<title>` tag does have an output visible to the user. It just doesn’t display within the
+document itself, but rather, on the tab of the document as shown in the browser. You
+can see that the `<title>` tag in this document wraps around the text “First HTML File”. In
+the image below you can see the text displayed in the corresponding tab of the browser.
+
+## The `<body>` Tag
+Now we come to the meat of the document! The `<body>` tag encloses the body of
+content within the document. Everything that you want to display on the webpage
+should be within the body tags. In this case there are two different tags that denote two
+different types of content. The `<h1>` denotes “heading 1”, or the largest heading
+available to HTML. There are in fact six different heading sizes, all with their
+corresponding tags (`<h1>`, `<h2>`, `<h3>`, etc.). Headings are used just like they are in
+normal word documents, to separate sections of content and add structure to the page.
+
+The `<p>` element wraps around a paragraph and tells the browser that this block of text
+is in fact a paragraph. Paragraphs in HTML are just like paragraphs in Word. They are
+separated by a line, one from the other to increase readability, and they begin left
+aligned on the page when typing in English. Please note that HTML does not indent new
+paragraphs with the `<p>` tag. The layout and display of content in an HTML document
+should largely be modified using CSS (Cascading Style Sheets).
+
+## “Wrapping” It All Up
+Congratulations! If you followed along with this article, you have created your first
+HTML webpage! Although there is much more to learn, everything starts with the
+foundations laid in this article. The basic terms outlined above like tags, elements,
+attributes, and values are universal in HTML, so the better you understand those, the
+easier it will be to learn new tags, new attributes, new elements, and new values.
+Remember that coding is a skill, and as such, takes practice. So, get out there, get
+coding, and begin your odyssey!
