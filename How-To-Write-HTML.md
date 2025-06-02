@@ -7,8 +7,8 @@
     </head>
     <body>
         <h1> This Is Your First HTML File!</h1>
-        <p>HTML stands for HyperText Markup Language. It is designed to format content for the browser to read and parse. 
-        All webpages begin with HTML as their foundation.</p>
+        <p>HTML stands for HyperText Markup Language. It is designed to format content for the browser 
+        to read and parse. All webpages begin with HTML as their foundation.</p>
     </body>
 </html>
 ```
