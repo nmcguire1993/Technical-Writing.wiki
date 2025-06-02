@@ -18,7 +18,6 @@ HTML stands for HyperText Markup Language. It is commonly the first coding langu
 Think of HTML like a dictionary, only instead of words being defined, its content. A paragraph has a `<p>` tag to denote it as a paragraph. A heading has an `<h1>` tag to define it as a heading, and so on. All websites begin with HTML. Although it doesn’t look very pretty in its most basic form, it is simple to learn. In fact, by the end of this article, you will have made an entire HTML page yourself! 
 
 ## The `<!DOCTYPE html>` Tag 
-
 In the featured image for this article, you can see a basic HTML page. It begins with the `<!DOCTYPE html>` tag. All HTML pages begin with this tag to define the page to the source-code editor (the program you are writing your code in) as an HTML document. The doctype tag, when written as shown above, informs the source-code editor that the page is being written in HTML5, the latest version of HTML. This tag is also self-enclosed, meaning it does not have a corresponding closing tag to close it. Most elements in HTML have both opening and closing tags wrapped around content.
 
 ## The `<html>` Tag
@@ -67,3 +66,18 @@ attributes, and values are universal in HTML, so the better you understand those
 easier it will be to learn new tags, new attributes, new elements, and new values.
 Remember that coding is a skill, and as such, takes practice. So, get out there, get
 coding, and begin your odyssey!
+
+## Code Reference Table
+| Code | Type | Description | Self-Enclosed Element? |
+| ---- | ---- | ----------- | :-------------: |
+| `<!DOCTYPE html>` | Element | defines the document as an HTML document to the browser | Yes |
+| `<html>` | Element | contains all the HTML code | No |
+| `lang="en"` | Attribute | defines the document language as English (`<html>` attribute) | N/A |
+| `<head>` | Element | tells the browser how to display the HTML code | No |
+| `<meta>` | Element | defines parameters for displaying HTML code within the `<head>` tag | Yes |
+| `charset="UTF-8"` | Attribute | sets the character set to "UTF-8" encoding (`<meta>` attribute) | N/A |
+| `<title>` | Element | gives the HTML page a title (displayed in the tab of the browser) | No |
+| `<body>` | Element | wraps around all the content to be displayed on the HTML page | No |
+| `<h1>`, `<h2>`, `<h3>` | Element | heading tags | No |
+| `<p>` | Element | paragraph tag | No | 
+
