@@ -62,7 +62,7 @@ Google’s high-powered “Maps” tool allows anyone to navigate anywhere in th
 5. Drive to Your Destination
      1. Drive to your destination while on the navigation screen.
      2. Follow the directions given by the voice commands.  
-     **OR**  
+     **AND/OR**  
      3. View the screen for each turn.
 6. Arrive at your destination
      1. Click “Done” to exit navigation.
