@@ -27,11 +27,26 @@ Think of HTML like a dictionary, only instead of words being defined, it's conte
 In the featured image for this article, you can see a basic HTML page. It begins with the `<!DOCTYPE html>` tag. All HTML pages begin with this tag to define the page to the source-code editor (the program you are writing your code in) as an HTML document. The doctype tag, when written as shown above, informs the source-code editor that the page is being written in HTML5, the latest version of HTML. This tag is also self-enclosed, meaning it does not have a corresponding closing tag to close it. Most elements in HTML have both opening and closing tags wrapped around content.
 
 ## The `<html>` Tag
+
+```
+<html lang="en">
+...
+</html>
+```
+
 The `<html>` tag is also always included in an HTML document. This tag defines the scope of the HTML document within the source-code editor. It is saying “everything within these tags is HTML code”. You can still write other coding languages between these tags, but they require special tags to do so. We will discuss this further in a future article.  
 
 You will notice that the <html> tag has other wording inside of it: `lang=”en”`. The `lang` in this code means “language” and it is an attribute. An attribute is a bit of code that is added to an element that enhances the element or adds something new to it. In this case, the “lang” attribute is assigned a value of “en” or English. This tells the browser that the document is written in English and that it should regard it as such.
 
 ## The `<head>` Tag
+
+```
+ <head>
+        <meta charset="UTF-8">
+        <title>First HTML File</title>
+    </head>
+```
+
 The `<head>` tag is a special tag in HTML since it does not affect the content of the HTML page. All the information within the `<head>` tag is there for the browser to display the document properly. Within the `<head>` tag you will see a `<meta>` tag with an attribute (charset) that has a value of “UTF-8”. This `<meta>` tag tells the browser the specifics of what kind of characters to use (the “charset” attribute, in this case, UTF-8). Notice that the `<meta>` tag is also a self-enclosing tag. There are different `<meta>` tags, but they all specify something to the browser to help it display the webpage as intended by the coder (that’s you!).
 
 The other tag within the `<head>` tag is the `<title>` tag. The `<title>` tag tells the browser what the title of the specific page is that the user is on. Unlike the `<meta>` tags, the `<title>` tag does have an output visible to the user. It just doesn’t display within the document itself, but rather, on the tab of the document as shown in the browser. You can see that the `<title>` tag in this document wraps around the text “First HTML File”. In the image below you can see the text displayed in the second tab of the browser.  
@@ -39,6 +54,15 @@ The other tag within the `<head>` tag is the `<title>` tag. The `<title>` tag te
 ![my_first_HTML_page](https://github.com/user-attachments/assets/649ee1cd-2e08-4bb5-bc25-82cdd0803fb9)
 
 ## The `<body>` Tag
+
+```
+<body>
+    <h1> This Is Your First HTML File!</h1>
+    <p>HTML stands for HyperText Markup Language. It is designed to format content for the browser 
+        to read and parse. All webpages begin with HTML as their foundation.</p>
+</body>
+```
+
 Now we come to the meat of the document! The `<body>` tag encloses the body of
 content within the document. Everything that you want to display on the webpage
 should be within the body tags. In this case there are two different tags that denote two
