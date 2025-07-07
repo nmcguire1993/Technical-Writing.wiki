@@ -12,7 +12,6 @@
     </body>
 </html>
 ```
-<button type="submit">Submit</button>
 
 ## Introduction
 HTML stands for HyperText Markup Language. It is commonly the first coding language that people learn since it is so foundational to a webpage. Properly speaking however, HTML is a markup language, and not a coding language. A markup language takes basic content, like an article, and wraps that content in tags that define the type of content to the browser. This enables the browser to parse through the content and display it appropriately to the user’s device.  
