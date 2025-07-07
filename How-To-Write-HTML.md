@@ -19,6 +19,11 @@ HTML stands for HyperText Markup Language. It is commonly the first coding langu
 Think of HTML like a dictionary, only instead of words being defined, it's content. A paragraph has a `<p>` tag to denote it as a paragraph. A heading has an `<h1>` tag to define it as a heading, and so on. All websites begin with HTML. Although it doesn’t look very pretty in its most basic form, it is simple to learn. In fact, by the end of this article, you will have made an entire HTML page yourself! 
 
 ## The `<!DOCTYPE html>` Tag 
+
+```HTML
+<!DOCTYPE html>
+```
+
 In the featured image for this article, you can see a basic HTML page. It begins with the `<!DOCTYPE html>` tag. All HTML pages begin with this tag to define the page to the source-code editor (the program you are writing your code in) as an HTML document. The doctype tag, when written as shown above, informs the source-code editor that the page is being written in HTML5, the latest version of HTML. This tag is also self-enclosed, meaning it does not have a corresponding closing tag to close it. Most elements in HTML have both opening and closing tags wrapped around content.
 
 ## The `<html>` Tag
