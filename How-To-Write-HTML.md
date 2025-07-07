@@ -30,6 +30,7 @@ In the featured image for this article, you can see a basic HTML page. It begins
 
 ```HTML
 <html lang="en">
+
 ...
 
 </html>
