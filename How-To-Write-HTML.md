@@ -43,9 +43,9 @@ You will notice that the <html> tag has other wording inside of it: `lang=”en�
 
 ```HTML
  <head>
-        <meta charset="UTF-8">
-        <title>First HTML File</title>
-    </head>
+     <meta charset="UTF-8">
+     <title>First HTML File</title>
+ </head>
 ```
 
 The `<head>` tag is a special tag in HTML since it does not affect the content of the HTML page. All the information within the `<head>` tag is there for the browser to display the document properly. Within the `<head>` tag you will see a `<meta>` tag with an attribute (charset) that has a value of “UTF-8”. This `<meta>` tag tells the browser the specifics of what kind of characters to use (the “charset” attribute, in this case, UTF-8). Notice that the `<meta>` tag is also a self-enclosing tag. There are different `<meta>` tags, but they all specify something to the browser to help it display the webpage as intended by the coder (that’s you!).
