@@ -28,9 +28,10 @@ In the featured image for this article, you can see a basic HTML page. It begins
 
 ## The `<html>` Tag
 
-```
+```HTML
 <html lang="en">
 ...
+
 </html>
 ```
 
@@ -40,7 +41,7 @@ You will notice that the <html> tag has other wording inside of it: `lang=‚Äùen‚
 
 ## The `<head>` Tag
 
-```
+```HTML
  <head>
         <meta charset="UTF-8">
         <title>First HTML File</title>
@@ -55,7 +56,7 @@ The other tag within the `<head>` tag is the `<title>` tag. The `<title>` tag te
 
 ## The `<body>` Tag
 
-```
+```HTML
 <body>
     <h1> This Is Your First HTML File!</h1>
     <p>HTML stands for HyperText Markup Language. It is designed to format content for the browser 
