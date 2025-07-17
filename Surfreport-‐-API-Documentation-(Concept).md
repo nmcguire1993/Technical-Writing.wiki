@@ -34,7 +34,7 @@ In the above code, replace "APIKEY" with your API key.
 
 ### Example
 
-```curl
+```json
 {
     "surfreport": [
         {
