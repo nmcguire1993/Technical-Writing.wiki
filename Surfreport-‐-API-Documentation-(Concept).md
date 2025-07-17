@@ -70,4 +70,7 @@ In the above code, replace "APIKEY" with your API key.
 | <code><b>{day}<b></code> | Object | The day that the forecast is pulling from. This includes data such as the tide, wind, watertemp, surf height, and a recommendation based on prevailing conditions. |
 | <code><b>{time}<b></code> | Integer | The time of day that the readings are being taken from. This is only included in the response if it was specified as a parameter in the request. |
 | <code>{day}/{time}/<b>{tide}<b></code> | Integer | The level of the tide at the specified time. Negative integers indicate that the tide is incoming. |
-| <code>{day}/{time}/<b>{wind}<b></code>
+| <code>{day}/{time}/<b>{wind}<b></code> | Integer | The wind speed at the specified time. |
+| <code>{day}/{time}/<b>{watertemp}<b></code> | Integer | The temperature of the water. |
+| <code>{day}/{time}/<b>{surfheight}<b></code> | Integer | The average height of the waves from the bottom of a wave to the top. |
+| <code>{day}/{time}/<b>{recommendation}<b></code> | Ennumerated String | A recommendation of whether it is safe to surf based on the available conditions. Valid values include (1) "Go surfing!", (2) "Surfing conditions are okay, and (3) "Not a good day for surfing". |
