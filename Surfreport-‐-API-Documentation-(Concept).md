@@ -55,7 +55,6 @@ In the above code, replace "APIKEY" with your API key.
                     "recommendation": "Surfing conditions are okay, not great"
                 }
                 ...
-
             }
         }
     ]
